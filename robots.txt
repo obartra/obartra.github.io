@@ -2,4 +2,4 @@
 
 User-agent: *
 
-Sitemap: https://obartra.github.io/museum-of-alternative-displays/sitemap.xml
+Sitemap: https://altdisplays.com/sitemap.xml
